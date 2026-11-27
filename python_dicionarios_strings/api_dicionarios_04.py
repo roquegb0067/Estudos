@@ -14,6 +14,6 @@ def agrupar_tokens_por_modelo(lista_req):
       resumo[modelo] = 0
     resumo[modelo] += tokens
   return resumo
-total_gastos = agrupar_tokens_por_modelo(requisicoes)
+resumo = agrupar_tokens_por_modelo(requisicoes)
 for modelo, total in resumo.items():
   print(f"{modelo}: {total} tokens")
