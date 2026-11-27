@@ -6,7 +6,6 @@ comandos_brutos = [
     "   ",
     "  /resumo_codigo  ",
 ]
-tratar_texto()
 def tratar_texto(): 
     comandos_limpos = []
 
@@ -21,6 +20,7 @@ for item in comandos_brutos:
         comandos_limpos.append(comandos_limposs)
 
     print("Lista limpa:", comandos_limposs)
+tratar_texto()
 # tarefa 2
 tags_texto = "python ; llm ; embeddings ; rag ; termux"
 tags = tags_texto.split(",")
