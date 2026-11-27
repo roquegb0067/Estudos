@@ -15,3 +15,5 @@ def filtrar_erros(lista_logs):
   return erro
 erros = filtrar_erros(logs)
 print(erros)
+texto_junto = " / ".join(erros)
+print(f"Mensagens válidas ({len(erros)}): {texto_junto}")
