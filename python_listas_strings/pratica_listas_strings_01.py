@@ -10,13 +10,13 @@ def tratar_texto():
     comandos_limpos = []
 
 # 2. Seu conhecido 'for' passando por cada item da lista
-for item in comandos_brutos:
+    for item in comandos_brutos:
     # .strip() tira espaços e quebras de linha nas pontas
     # .lower() deixa tudo minúsculo
-    comandos_tratados = item.strip().lower()
+        comandos_tratados = item.strip().lower()
 
     # Evita adicionar strings vazias
-    if comandos_limpos:
+        if comandos_limpos:
         comandos_tratados.append(comandos_limpos)
 
     print("Lista limpa:", comandos_limpos)
