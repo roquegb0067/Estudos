@@ -6,21 +6,23 @@ comandos_brutos = [
     "   ",
     "  /resumo_codigo  ",
 ]
-def tratar_texto(): 
+
+def tratar_texto(lista_bruta):
     comandos_limpos = []
 
-# 2. Seu conhecido 'for' passando por cada item da lista
-    for item in comandos_brutos:
-    # .strip() tira espaços e quebras de linha nas pontas
-    # .lower() deixa tudo minúsculo
-        comandos_tratados = item.strip().lower()
+    # Tudo que está indentado aqui dentro faz parte da função
+    for item in lista_bruta:
+        comando_tratado = item.strip().lower()
 
-    # Evita adicionar strings vazias
-        if comandos_limpos:
-        comandos_tratados.append(comandos_limpos)
+        # Agora testamos a string tratada e damos .append() na LISTA
+        if comando_tratado:
+            comandos_limpos.append(comando_tratado)
 
-    print("Lista limpa:", comandos_limpos)
-tratar_texto()
+    return comandos_limpos
+
+resultado_1 = tratar_texto(comandos_brutos)
+print("Lista limpa:", resultado_1)
+
 # tarefa 2
 tags_texto = "python ; llm ; embeddings ; rag ; termux"
 tags = tags_texto.split(",")
