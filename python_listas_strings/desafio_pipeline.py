@@ -9,3 +9,5 @@ def preparar_topicos(texto_bruto):
   return lista_limpa
 lista_final = preparar_topicos(raw_line)
 print(lista_final)
+texto_formatado = " | ".join(lista_final)
+print(f"Tópicos ({len(lista_final)}): {texto_formatado}")
