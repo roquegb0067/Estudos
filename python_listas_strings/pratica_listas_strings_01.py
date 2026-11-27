@@ -16,7 +16,7 @@ for item in comandos_brutos:
     comandos_limpos = item.strip().lower()
 
     # Evita adicionar strings vazias
-    if comandos_limposs:
+    if comandos_limpos:
         comandos_limpos.append(comandos_limpos)
 
     print("Lista limpa:", comandos_limpos)
