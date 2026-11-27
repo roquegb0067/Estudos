@@ -17,9 +17,9 @@ for item in comandos_brutos:
 
     # Evita adicionar strings vazias
     if comandos_limposs:
-        comandos_limpos.append(comandos_limposs)
+        comandos_limpos.append(comandos_limpos)
 
-    print("Lista limpa:", comandos_limposs)
+    print("Lista limpa:", comandos_limpos)
 tratar_texto()
 # tarefa 2
 tags_texto = "python ; llm ; embeddings ; rag ; termux"
