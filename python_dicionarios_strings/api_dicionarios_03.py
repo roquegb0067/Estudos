@@ -12,4 +12,4 @@ def preparar_top_3(listas_frases):
 top_3 = preparar_top_3(frases_brutas)
 print(top_3)
 for i, topico in enumerate(top_3, start=1):
-  print(f"#{index}: {topico}")
+  print(f"#{i}: {topico}")
