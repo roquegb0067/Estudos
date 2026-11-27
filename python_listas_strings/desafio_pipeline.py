@@ -2,8 +2,8 @@ raw_line = "  sistemas de ia ;  ; APRENDIZADO DE MAQUINA\n ; redes neurais  ;   
 def preparar_topicos(texto_bruto): 
   lista = texto_bruto.split(";")
   for item in lista:
-    item.strip().lower()
-    if item.strip():
-      lista_tratada.append(item)
+    lista_tratada = item.strip().lower()
+    if lista_tratada.strip():
+      lista_limpa.append(lista_tratada)
 preparar_topicos(raw_line)
 print(lista_tratada)
