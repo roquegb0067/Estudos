@@ -21,7 +21,6 @@ for item in limpar_lista:
         lista_limpa.append(lista_limpas)
 
     print("Lista limpa:", lista_limpas)
-    return lista_limpas
 # tarefa 2
 tags_texto = "python ; llm ; embeddings ; rag ; termux"
 tags = tags_texto.split(",")
