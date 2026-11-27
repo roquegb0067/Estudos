@@ -6,7 +6,8 @@ frases_brutas = [
 ]
 def preparar_top_3(listas_frases): 
   limpas = []
-  limpas.append(listas_frases.strip().replace("_", " "))
+  for item in lista:
+    limpas.append(item.strip().replace("_", " "))
   return limpas[:3]
 top_3 = preparar_top_3(frases_brutas)
 print(top_3)
