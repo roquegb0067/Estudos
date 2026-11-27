@@ -14,4 +14,4 @@ def resumir_sucessos(listas_respostas):
 sucessos = resumir_sucessos(respostas_api)
 texto_formatado = " | ".join(sucessos)
 
-print(f"Sucessos ({len(sucessos:)}) {texto_formatado}")
+print(f"Sucessos ({len(sucessos:)}):  {texto_formatado}")
