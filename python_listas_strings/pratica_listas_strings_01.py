@@ -25,11 +25,12 @@ print("Lista limpa:", resultado_1)
 
 # tarefa 2
 tags_texto = "python ; llm ; embeddings ; rag ; termux"
-tags = tags_texto.split(",")
-print(" | ".join(tags))  # token1 | token2 | token3
+tags = tags_texto.split(" ; ")
+print(" | ".join(tags))
 
 mensagem = f"Total de itens processados: {len(tags)}"
 print(mensagem)
+
 # tarefa 3
 mensagens_sujas = [
     "  Primeira linha  ",
@@ -37,15 +38,13 @@ mensagens_sujas = [
     "SEGUNDA LINHA\n",
     "  Terceira linha",
 ]
-mensgens_limpas = []
+mensagens_limpas = []
 
-# 2. Seu conhecido 'for' passando por cada item da lista
 for item in mensagens_sujas:
-    # .strip() tira espaços e quebras de linha nas pontas
-    # .lower() deixa tudo minúsculo
-    mensagens_tratadas = item.strip().lower()
+    mensagem_tratada = item.strip().lower()
 
-    # Evita adicionar strings vazias
-    if mensgens_tratadas:
-        mensgens_limpas.append(mensagens_tratadas)
-print("Lista limpa:", mensgens_limpas)
+    if mensagem_tratada:
+        mensagens_limpas.append(mensagem_tratada)
+
+texto_junto = " / ".join(mensagens_limpas)
+print(f"Mensagens válidas ({len(mensagens_limpas)}): {texto_junto}")
