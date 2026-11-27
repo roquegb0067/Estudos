@@ -13,5 +13,5 @@ def filtrar_erros(lista_logs):
       if "[ERROR]" in logs_tratados: 
         erro.append(logs_tratados)
   return erro
- erros = filtrar_erros(logs)
- print(erros)
+erros = filtrar_erros(logs)
+print(erros)
