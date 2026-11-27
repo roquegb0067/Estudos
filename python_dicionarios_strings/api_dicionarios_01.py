@@ -8,7 +8,7 @@ def resumir_sucessos(listas_respostas):
   detalhes = []
   for item in listas_respostas:
     if item.get("ok"):
-      latencia = item.get("latencia, ms", 0)
+      latencia = item.get("latencia_ms", 0)
       detalhes.append(f"{item['servico']} ({latencia}ms)")
   return detalhes
 sucessos = resumir_sucessos(respostas_api)
