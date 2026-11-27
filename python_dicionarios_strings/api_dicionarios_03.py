@@ -1,0 +1,12 @@
+frases_brutas = [
+    "  usar_ia_no_backend  ",
+    "  tratar_strings_em_python\n",
+    "  listas_e_dicionarios  ",
+    "  ignorar_essa_quarta  ",
+]
+def preparar_top_3(listas_frases): 
+  limpas = []
+  limpas.append(listas_frases.strip().replace("_", " "))
+  return limpas[:3]
+for i, topico in enumerate(top_3, start=1):
+  print(topico)
