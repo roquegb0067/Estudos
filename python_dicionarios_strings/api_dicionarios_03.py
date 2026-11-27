@@ -8,7 +8,7 @@ def preparar_top_3(listas_frases):
   limpas = []
   limpas.append(listas_frases.strip().replace("_", " "))
   return limpas[:3]
-top_3 = limpas
+top_3 = preparar_top_3(frases_brutas)
+print(top_3)
 for i, topico in enumerate(top_3, start=1):
-  print(top_3)
   print(topico)
