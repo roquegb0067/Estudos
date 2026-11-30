@@ -12,17 +12,19 @@ payload_json = """
 def processar_payload(texto_json): 
   dados = json.loads(texto_json)
   lista_req = dados.get("requisicoes", [])
-  
-  def agrupar_tokens_por_modelo(lista_req):
-    resumo = {}
-    for item in lista_req:
-      modelo = item.get("modelo", "desconhecido")
-      uso = item.get("uso", {})
-      tokens = uso.get("tokens_entrada", 0) + uso.get("tokens_saida", 0)
-      if modelo not in resumo:
-        resumo[modelo] = 0
-      resumo[modelo] += tokens
+  return json_tratado
+def agrupar_tokens_por_modelo(lista_req):
+  resumo = {}
+  for item in lista_req:
+    modelo = item.get("modelo", "desconhecido")
+    uso = item.get("uso", {})
+    tokens = uso.get("tokens_entrada", 0)
+    uso.get("tokens_saida", 0)
+    if modelo not in resumo:
+      resumo[modelo] = 0
+    resumo[modelo] += tokens
     return resumo
-resumo = agrupar_tokens_por_modelo(requisicoes)
+dicionario = processar_payload(payload_json)
+resumo = agrupar_tokens_por_modelo(dicionario)
 for modelo, total in resumo.items():
   print(f"{modelo}: {total} tokens")
