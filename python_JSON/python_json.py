@@ -23,7 +23,7 @@ def agrupar_tokens_por_modelo(lista_req):
     if modelo not in resumo:
       resumo[modelo] = 0
     resumo[modelo] += tokens
-    return resumo
+  return resumo
 dicionario = processar_payload(payload_json)
 resumo = agrupar_tokens_por_modelo(dicionario)
 for modelo, total in resumo.items():
