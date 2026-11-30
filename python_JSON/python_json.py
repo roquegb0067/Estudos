@@ -12,7 +12,7 @@ payload_json = """
 def processar_payload(texto_json): 
   dados = json.loads(texto_json)
   lista_req = dados.get("requisicoes", [])
-  return json_tratado
+  return lista_req
 def agrupar_tokens_por_modelo(lista_req):
   resumo = {}
   for item in lista_req:
