@@ -18,8 +18,7 @@ def agrupar_tokens_por_modelo(lista_req):
   for item in lista_req:
     modelo = item.get("modelo", "desconhecido")
     uso = item.get("uso", {})
-    tokens = uso.get("tokens_entrada", 0)
-    uso.get("tokens_saida", 0)
+    tokens = uso.get("tokens_entrada", 0) + uso.get("tokens_saida", 0)
     if modelo not in resumo:
       resumo[modelo] = 0
     resumo[modelo] += tokens
@@ -27,4 +26,4 @@ def agrupar_tokens_por_modelo(lista_req):
 dicionario = processar_payload(payload_json)
 resumo = agrupar_tokens_por_modelo(dicionario)
 for modelo, total in resumo.items():
-  print(f"{modelo}: {total} tokens")
+  print(json.dumps(resumo, indent=2))
