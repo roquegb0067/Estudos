@@ -25,5 +25,5 @@ def agrupar_tokens_por_modelo(lista_req):
   return resumo
 dicionario = processar_payload(payload_json)
 resumo = agrupar_tokens_por_modelo(dicionario)
-for modelo, total in resumo.items():
-  print(json.dumps(resumo, indent=2))
+
+print(json.dumps(resumo, indent=2))
